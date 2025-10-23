@@ -119,7 +119,7 @@ can be translated into *computational geometry* and *CAD scripting.*
 ---
 
 ### Demo
-`/media/demo.gif`
+![Pelton Wheel Automation Demo](media/demo.gif)
 
 ---
 
